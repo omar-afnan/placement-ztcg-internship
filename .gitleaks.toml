@@ -1,0 +1,11 @@
+title = "Placement Internship Secret Scanning"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allow safe example placeholders"
+regexes = [
+    '''api key '',
+    '''EXAMPLE_TOKEN_ONLY'''
+]
