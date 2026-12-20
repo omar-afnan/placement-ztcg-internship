@@ -6,6 +6,6 @@ useDefault = true
 [allowlist]
 description = "Allow safe example placeholders"
 regexes = [
-    '''api key '',
-    '''EXAMPLE_TOKEN_ONLY'''
+    "api key ",
+    "EXAMPLE_TOKEN_ONLY"
 ]
